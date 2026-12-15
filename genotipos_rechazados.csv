@@ -1,0 +1,4 @@
+id,motivo_rechazo
+I19,código inválido (AX)
+I24,genotipo vacío o faltante
+I28,código inválido (--)

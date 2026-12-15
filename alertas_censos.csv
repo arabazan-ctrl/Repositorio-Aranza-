@@ -1,0 +1,12 @@
+mes,abundancia,cambio_absoluto,cambio_porcentual,categoria
+2,260.0,20.0,8.3333,estable
+3,255.0,-5.0,-1.9231,estable
+4,210.0,-45.0,-17.6471,alerta
+5,174.0,-36.0,-17.1429,alerta
+6,180.0,6.0,3.4483,estable
+7,205.0,25.0,13.8889,estable
+8,240.0,35.0,17.0732,aumento
+9,238.0,-2.0,-0.8333,estable
+10,190.0,-48.0,-20.1681,alerta
+11,185.0,-5.0,-2.6316,estable
+12,222.0,37.0,20.0,aumento

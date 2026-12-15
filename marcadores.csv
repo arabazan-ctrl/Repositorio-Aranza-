@@ -1,0 +1,4 @@
+frecuencia_previa,prob_positivo,prob_V_dado_pos,prob_V_dado_neg,verdaderos_positivos_esperados,falsos_positivos_esperados,categoria
+0.01,0.207,0.043478,0.001261,9.0,198.0,baja
+0.1,0.27,0.333333,0.013699,90.0,180.0,baja
+0.5,0.55,0.818182,0.111111,450.0,100.0,evidencia alta
